@@ -1,6 +1,7 @@
+<img width="1493" height="766" alt="Screenshot 2026-06-28 at 6 54 03 AM" src="https://github.com/user-attachments/assets/3f4df79c-47bb-49f5-9dfa-539f6ce7af89" />
 <img width="1512" height="783" alt="Screenshot 2026-06-28 at 6 56 20 AM" src="https://github.com/user-attachments/assets/153bcf4c-b65a-4125-862c-9e8316e046de" />
 <img width="1512" height="776" alt="Screenshot 2026-06-28 at 6 54 34 AM" src="https://github.com/user-attachments/assets/05372812-09b3-42af-9692-578114a0436a" />
-<img width="1493" height="766" alt="Screenshot 2026-06-28 at 6 54 03 AM" src="https://github.com/user-attachments/assets/3f4df79c-47bb-49f5-9dfa-539f6ce7af89" />
+
 
 
 # Simi Insights
