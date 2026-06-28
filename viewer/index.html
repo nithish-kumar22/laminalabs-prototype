@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simi · Watch</title>
+    <link rel="stylesheet" href="/viewer/styles.css" />
+  </head>
+  <body class="viewer">
+    <main id="stage" class="stage">
+      <h1 id="title" class="title">Loading…</h1>
+
+      <p id="error" class="error hidden"></p>
+
+      <div id="gate" class="gate hidden">
+        <p>Enter your email to watch this video.</p>
+        <form id="gate-form">
+          <input
+            id="gate-email"
+            type="email"
+            placeholder="you@company.com"
+            required
+          />
+          <button type="submit" class="btn-primary">Start watching</button>
+        </form>
+      </div>
+
+      <video id="video" class="video hidden" controls playsinline></video>
+
+      <section id="quiz" class="quiz hidden">
+        <h2>Knowledge check</h2>
+        <p class="quiz-sub">Answer a few questions to confirm you got it.</p>
+        <div id="quiz-body"></div>
+        <div id="quiz-result" class="result hidden"></div>
+      </section>
+    </main>
+
+    <script src="/viewer/tracker.js"></script>
+    <script src="/viewer/viewer.js"></script>
+  </body>
+</html>

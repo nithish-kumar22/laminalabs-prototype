@@ -1,0 +1,178 @@
+:root {
+  --bg: #0b0f17;
+  --panel: #131a26;
+  --panel-2: #1b2433;
+  --text: #e6ebf2;
+  --muted: #8b97a8;
+  --accent: #5b8cff;
+  --good: #2ecc71;
+  --bad: #ff5c6c;
+  --border: #243044;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.viewer .stage {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 650;
+  margin: 0 0 18px;
+}
+
+.video {
+  width: 100%;
+  border-radius: 14px;
+  background: #000;
+  border: 1px solid var(--border);
+}
+
+.error {
+  color: var(--bad);
+  background: rgba(255, 92, 108, 0.1);
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.gate {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.gate form {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+input[type="email"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.quiz {
+  margin-top: 24px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  animation: slideup 0.35s ease;
+}
+
+@keyframes slideup {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.quiz h2 {
+  margin: 0 0 4px;
+}
+
+.quiz-sub {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.q-card {
+  margin-bottom: 18px;
+}
+
+.q-prompt {
+  font-weight: 550;
+  margin: 0 0 10px;
+}
+
+.q-prompt span {
+  color: var(--accent);
+  margin-right: 6px;
+}
+
+.q-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.q-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  background: var(--panel-2);
+}
+
+.q-option.correct {
+  border-color: var(--good);
+  background: rgba(46, 204, 113, 0.12);
+}
+
+.q-option.incorrect {
+  border-color: var(--bad);
+  background: rgba(255, 92, 108, 0.12);
+}
+
+.result {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.result.pass {
+  background: rgba(46, 204, 113, 0.14);
+  color: var(--good);
+}
+
+.result.fail {
+  background: rgba(255, 92, 108, 0.14);
+  color: var(--bad);
+}

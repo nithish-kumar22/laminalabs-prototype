@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simi Insights</title>
+    <link rel="stylesheet" href="/dashboard/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">◆</span> Simi <span class="brand-sub">Insights</span>
+      </div>
+      <nav class="top-nav">
+        <button class="nav-btn active" data-view="videos">Videos</button>
+        <button class="nav-btn" data-view="gaps">Knowledge Gaps</button>
+      </nav>
+      <div class="apikey">
+        <label>API key</label>
+        <input id="apikey" type="password" placeholder="x-api-key" />
+      </div>
+    </header>
+
+    <!-- Videos view -->
+    <main id="view-videos" class="layout">
+      <aside class="sidebar">
+        <h3>Your videos</h3>
+        <ul id="video-list" class="video-list"></ul>
+      </aside>
+
+      <section class="content">
+        <div id="video-empty" class="empty">Select a video to see its insights.</div>
+
+        <div id="video-detail" class="hidden">
+          <div class="detail-head">
+            <div>
+              <h1 id="v-title"></h1>
+              <p id="v-meta" class="muted"></p>
+            </div>
+            <div class="detail-actions">
+              <button id="copy-share" class="btn-ghost">Copy share link</button>
+              <a id="open-viewer" class="btn-ghost" target="_blank">Open viewer</a>
+            </div>
+          </div>
+
+          <div class="tabs">
+            <button class="tab active" data-tab="insights">Insights</button>
+            <button class="tab" data-tab="quiz">Knowledge check</button>
+          </div>
+
+          <!-- Insights tab -->
+          <div id="tab-insights" class="tab-panel">
+            <div id="kpis" class="kpis"></div>
+
+            <div class="card">
+              <div class="card-head">
+                <h2>Audience retention</h2>
+                <span class="muted">% of viewers still watching by second</span>
+              </div>
+              <div id="retention-chart"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h2>Concept-by-concept</h2>
+                <span class="muted"
+                  >Drop-off and rewatch mapped to the script's concepts</span
+                >
+              </div>
+              <div id="segment-list"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h2>Comprehension</h2>
+                <span class="muted">From the attached knowledge check</span>
+              </div>
+              <div id="quiz-analytics"></div>
+            </div>
+          </div>
+
+          <!-- Quiz tab -->
+          <div id="tab-quiz" class="tab-panel hidden">
+            <div class="card">
+              <div class="card-head">
+                <h2>Auto-generated questions</h2>
+                <div class="quiz-toolbar">
+                  <span id="quiz-status" class="badge"></span>
+                  <button id="regen-quiz" class="btn-ghost">Regenerate</button>
+                  <button id="publish-quiz" class="btn-primary">Publish</button>
+                </div>
+              </div>
+              <div id="quiz-editor"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Knowledge Gaps view -->
+    <main id="view-gaps" class="layout-full hidden">
+      <section class="content">
+        <h1>Knowledge Gap Dashboard</h1>
+        <p class="muted">
+          Concepts ranked by how consistently your learners miss them, across
+          every video in <strong>demo-org</strong>.
+        </p>
+        <div id="gaps-table" class="card"></div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="/dashboard/app.js"></script>
+  </body>
+</html>
